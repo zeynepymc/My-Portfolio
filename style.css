@@ -1,0 +1,157 @@
+/* GENEL */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background-color: #f9f9f9;
+}
+
+/* BODY */
+body {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 20px;
+  background-color: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.name-photo {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007acc;
+  box-shadow: 0 0 8px rgba(0,122,204,0.3);
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 6px;
+  color: #007acc;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #007acc;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  color: #99ccff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 10px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  border-radius: 4px;
+}
+
+nav a:hover {
+    color: #003366;
+}
+
+/* MAIN SECTIONS */
+main section {
+  margin-bottom: 40px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+h2 {
+  margin-bottom: 15px;
+  border-left: 5px solid #007acc;
+  padding-left: 10px;
+}
+
+h3 {
+  color: #007acc;
+  margin-bottom: 10px;
+}
+
+h4 {
+  color: #003366; 
+}
+
+/* LISTLER */
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 6px;
+}
+
+/* LINKLER */
+a {
+  color: #007acc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px 10px;
+  color: #777;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav li {
+    margin: 8px 0;
+  }
+  .name-photo {
+    flex-direction: column;
+  }
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+  }
+}
